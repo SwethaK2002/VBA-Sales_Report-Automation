@@ -1,0 +1,95 @@
+OrderID,OrderDate,CustomerName,Region,Product,Category,Quantity,UnitPrice,Salesperson
+ORD1032,18-01-2025,Om Enterprises,north ,Notebook Set,Stationery,1,150,Rahul Iyer
+ORD1072,2025-04-14,City Stationers,South,Bookshelf,Furniture,2,5600,Deepa S
+ORD1026,01/15/2025,Nova Furnishings,North,Desk Lamp,Furniture,1,850,Priya Nair
+ORD1053,07/10/2025,Om Enterprises,north ,LED Monitor 24in,Electronics,3,8500,priya nair
+ORD1043,29-05-2025,Om enterprises ,North,Notebook Set,Stationery,1,150,Arjun  Mehta
+ORD1041,12/02/25,Nova Furnishings,East,Laptop Pro 15,Electronics,5,65000,Rahul Iyer
+ORD1061,07/24/2025,Vikram traders,South,Ballpoint Pens (Box),Stationery,1,90,Deepa S
+ORD1089,18/04/25,Om enterprises ,North,Desk Lamp,Furniture,0,850,Deepa S
+ORD1014,28-02-2025,Sunrise Retail,East,Notebook Set,Stationery,5,150,kavita Rao
+ORD1037,02/19/2025,City Stationers,South,Bookshelf,Furniture,5,5600, Sanjay Kumar
+ORD1059,23-07-2025,Om Enterprises,SOUTH,Notebook Set,Stationery,2,150,Priya Nair
+ORD1038,13/03/25,Nova Furnishings,North,Standing Desk,Furniture,-1,12000,Priya Nair
+ORD1086,2025-03-11,Metro Supplies,North,Notebook Set,Stationery,10,150, Sanjay Kumar
+ORD1075,30/04/25,Bright Electronics,South,Bluetooth Speaker,Electronics,0,2200,Arjun  Mehta
+ORD1087,01/03/25,Sunrise Retail,South,Office Chair,Furniture,0,4500,Deepa S
+ORD1033,21/06/25,Om enterprises ,South,Standing Desk,Furniture,10,12000,Arjun  Mehta
+ORD1001,13-06-2025,Om Enterprises,East,Laptop Pro 15,Electronics,0,65000,kavita Rao
+ORD1062,07/25/2025,Sunrise Retail,East ,LED Monitor 24in,Electronics,2,8500,Deepa S
+ORD1036,16/01/25,Sunrise Retail,East ,Notebook Set,Stationery,-1,150,kavita Rao
+ORD1006,02/09/2025,City Stationers,North,Notebook Set,Stationery,1,150,Priya Nair
+ORD1047,03/08/2025,City Stationers,East,Notebook Set,Stationery,2,150, Sanjay Kumar
+ORD1064,03/20/2025,Om Enterprises,SOUTH,Standing Desk,Furniture,1,12000,Deepa S
+ORD1020,02/06/25,Vikram Traders,north ,Bookshelf,Furniture,3,5600,Priya Nair
+ORD1082,04/02/25,Vikram traders,north ,Bookshelf,Furniture,10,5600,Arjun  Mehta
+ORD1012,06/05/2025,Metro Supplies,South,Bookshelf,Furniture,0,5600,Arjun  Mehta
+ORD1058,04/05/2025,Global Mart,North,Ballpoint Pens (Box),Stationery,2,90,priya nair
+ORD1067,10-01-2025,Vikram traders,East,Desk Lamp,Furniture,5,850,Deepa S
+ORD1046,29-05-2025,Om enterprises ,West,Desk Lamp,Furniture,1,850,priya nair
+ORD1045,02-06-2025,Om enterprises ,North,Standing Desk,Furniture,5,12000,kavita Rao
+ORD1068,05-06-2025,Global Mart,South,Ballpoint Pens (Box),Stationery,10,90,Arjun Mehta
+ORD1019,06/10/2025,City Stationers,North,Ballpoint Pens (Box),Stationery,10,90,Deepa S
+ORD1008,18-05-2025,Global Mart,north ,Ballpoint Pens (Box),Stationery,1,90,priya nair
+ORD1076,07/23/2025,Om enterprises ,north ,Wireless Mouse,Electronics,3,699,priya nair
+ORD1009,05/28/2025,Om Enterprises,SOUTH,Wireless Mouse,Electronics,1,699,Rahul Iyer
+ORD1039,13-01-2025,Om Enterprises,East ,Wireless Mouse,Electronics,-1,699, Sanjay Kumar
+ORD1010,01/21/2025,Nova Furnishings,East,Wireless Mouse,Electronics,5,699,priya nair
+ORD1040,15/04/25,City Stationers,East ,Bluetooth Speaker,Electronics,2,2200,Arjun Mehta
+ORD1013,2025-04-08,Vikram traders,SOUTH,Bookshelf,Furniture,2,5600,Arjun Mehta
+ORD1016,2025-02-06,Bright Electronics,SOUTH,Office Chair,Furniture,2,4500,Rahul Iyer
+ORD1084,03/08/2025,Bright Electronics,East ,LED Monitor 24in,Electronics,-1,8500,Arjun  Mehta
+ORD1003,08-01-2025,Om enterprises ,north ,Standing Desk,Furniture,2,12000,Arjun Mehta
+ORD1083,06/06/25,Nova Furnishings,South,Bookshelf,Furniture,5,5600,Arjun  Mehta
+ORD1005,27-07-2025,Vikram traders,West,Office Chair,Furniture,0,4500,Rahul Iyer
+ORD1065,2025-03-26,Vikram traders,East,Wireless Mouse,Electronics,-1,699,Deepa S
+ORD1015,2025-05-26,City Stationers,West,Standing Desk,Furniture,0,12000,Arjun  Mehta
+ORD1023,2025-06-10,Metro Supplies,South,Bookshelf,Furniture,10,5600,priya nair
+ORD1074,2025-03-19,Om enterprises ,East ,Standing Desk,Furniture,5,12000,priya nair
+ORD1088,2025-04-15,Vikram Traders,West,Bookshelf,Furniture,5,5600,kavita Rao
+ORD1048,2025-06-21,Sunrise Retail,East ,Bluetooth Speaker,Electronics,3,2200,Arjun Mehta
+ORD1002,05-02-2025,City Stationers,north ,Bookshelf,Furniture,1,5600,Arjun Mehta
+ORD1031,05/31/2025,Vikram Traders,SOUTH,Laptop Pro 15,Electronics,1,65000,kavita Rao
+ORD1006,02/09/2025,City Stationers,North,Notebook Set,Stationery,1,150,Priya Nair
+ORD1079,04/17/2025,Om Enterprises,West,Ballpoint Pens (Box),Stationery,5,90, Sanjay Kumar
+ORD1027,07/14/2025,Bright Electronics,West,Office Chair,Furniture,0,4500, Sanjay Kumar
+ORD1054,2025-02-22,Vikram Traders,East,Bookshelf,Furniture,5,5600,Priya Nair
+ORD1013,2025-04-08,Vikram traders,SOUTH,Bookshelf,Furniture,2,5600,Arjun Mehta
+ORD1071,19-06-2025,City Stationers,East,LED Monitor 24in,Electronics,10,8500,priya nair
+ORD1025,06-05-2025,Global Mart,East ,Wireless Mouse,Electronics,3,699,kavita Rao
+ORD1057,24-05-2025,Metro Supplies,SOUTH,Wireless Mouse,Electronics,1,699,Arjun Mehta
+ORD1066,2025-06-23,Metro Supplies,East,Laptop Pro 15,Electronics,1,65000,Rahul Iyer
+ORD1081,25/07/25,Sunrise Retail,South,Laptop Pro 15,Electronics,10,65000,Arjun  Mehta
+ORD1021,2025-06-24,City Stationers,East,Notebook Set,Stationery,1,150, Sanjay Kumar
+ORD1030,27-02-2025,Bright Electronics,north ,Notebook Set,Stationery,1,150,kavita Rao
+ORD1028,09/03/25,Om Enterprises,East ,Standing Desk,Furniture,10,12000,Rahul Iyer
+ORD1042,19/04/25,Om Enterprises,East,Office Chair,Furniture,2,4500,Arjun Mehta
+ORD1049,28-04-2025,Bright Electronics,South,Wireless Mouse,Electronics,10,699,Rahul Iyer
+ORD1034,04/03/25,Sunrise Retail,North,Ballpoint Pens (Box),Stationery,2,90,Deepa S
+ORD1007,2025-04-02,Vikram Traders,East ,Desk Lamp,Furniture,3,850,Arjun  Mehta
+ORD1024,07/15/2025,Vikram Traders,north ,Bookshelf,Furniture,-1,5600,priya nair
+ORD1080,17-06-2025,Om Enterprises,West,Wireless Mouse,Electronics,-1,699, Sanjay Kumar
+ORD1018,11/05/25,Sunrise Retail,North,Wireless Mouse,Electronics,-1,699, Sanjay Kumar
+ORD1055,12/06/25,Vikram traders,North,LED Monitor 24in,Electronics,1,8500, Sanjay Kumar
+ORD1011,2025-02-11,Global Mart,SOUTH,Notebook Set,Stationery,2,150,Priya Nair
+ORD1077,01/24/2025,Om Enterprises,East ,LED Monitor 24in,Electronics,2,8500, Sanjay Kumar
+ORD1073,06/23/2025,City Stationers,East,Desk Lamp,Furniture,10,850,Arjun Mehta
+ORD1051,2025-04-23,Bright Electronics,SOUTH,Desk Lamp,Furniture,-1,850,Arjun Mehta
+ORD1085,06/10/2025,Global Mart,North,LED Monitor 24in,Electronics,5,8500,kavita Rao
+ORD1021,2025-06-24,,East,Notebook Set,Stationery,1,150, Sanjay Kumar
+ORD1017,11/07/25,Om Enterprises,East,Desk Lamp,Furniture,5,850, Sanjay Kumar
+ORD1060,01/04/25,Om Enterprises,South,Desk Lamp,Furniture,0,850, Sanjay Kumar
+ORD1022,27-04-2025,Metro Supplies,East ,LED Monitor 24in,Electronics,10,8500,Priya Nair
+ORD1052,2025-06-20,Sunrise Retail,East,Wireless Mouse,Electronics,2,699,Priya Nair
+ORD1044,05/09/2025,Metro Supplies,North,Laptop Pro 15,Electronics,10,65000,Priya Nair
+ORD1050,2025-02-03,Global Mart,East,Wireless Mouse,Electronics,2,699, Sanjay Kumar
+ORD1004,05/24/2025,Nova Furnishings,South,Bookshelf,Furniture,5,5600,Rahul Iyer
+ORD1090,03-05-2025,City Stationers,East ,Notebook Set,Stationery,3,150,Deepa S
+ORD1056,2025-06-13,Bright Electronics,West,Office Chair,Furniture,0,4500,Deepa S
+ORD1035,01/04/25,Vikram Traders,East ,Ballpoint Pens (Box),Stationery,5,90,Priya Nair
+,,,,,,,,
+ORD1063,10/01/25,Nova Furnishings,East ,Standing Desk,Furniture,2,12000,priya nair
+ORD1029,2025-04-13,Sunrise Retail,West,Bluetooth Speaker,Electronics,10,2200,kavita Rao
+ORD1078,07-01-2025,Sunrise Retail,north ,Standing Desk,Furniture,5,12000,Arjun  Mehta
+ORD1070,04/04/25,Om enterprises ,East,Wireless Mouse,Electronics,0,699,priya nair
+ORD1069,01/07/25,Bright Electronics,East ,Laptop Pro 15,Electronics,10,65000,kavita Rao
